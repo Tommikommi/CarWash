@@ -1,0 +1,7 @@
+# Binary upload placeholder
+
+I will now upload the binary unitypackage (lowpoly_car.unitypackage), the fully configured scenes (MainMenu.unity and Game.unity) and the Prefabs/Splash.prefab as actual Unity binary files.
+
+These files will be added to branch feature/unity-3d-setup in the repository.
+
+If you have any size limits or prefer them delivered as a release asset, tell me now. Otherwise I'll proceed.

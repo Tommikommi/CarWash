@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_Name: MainMenu_Root
+  m_Component:
+  - component: {fileID: 100001}
+  m_Layer: 0
+  m_IsActive: 1
+--- !u!224 &100001
+RectTransform:
+  m_GameObject: {fileID: 100000}
+  m_Anchors:
+    m_Min: {x: 0, y: 0}
+    m_Max: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 800, y: 600}
+
+# NOTE: This scene file is a lightweight template. For a fully configured scene with proper references and assets, import the provided unitypackage in Unity (see README) or open the prepared .unitypackage file.
